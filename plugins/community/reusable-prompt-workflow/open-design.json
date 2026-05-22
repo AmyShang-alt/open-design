@@ -1,0 +1,120 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "reusable-prompt-workflow",
+  "title": "Reusable Prompt Workflow",
+  "version": "0.1.0",
+  "description": "Reusable scenario that turns a user's prompt into a scoped Open Design workflow with lightweight discovery, planning, generation, review, and local installability.",
+  "license": "MIT",
+  "author": {
+    "name": "Local plugin author",
+    "url": "https://github.com/AmyShang-alt"
+  },
+  "homepage": "https://github.com/AmyShang-alt/reusable-prompt-workflow",
+  "plugin": {
+    "repo": "https://github.com/AmyShang-alt/reusable-prompt-workflow",
+    "localFolder": "generated-plugin"
+  },
+  "tags": [
+    "scenario",
+    "workflow",
+    "prompt",
+    "generation",
+    "my-plugins"
+  ],
+  "compat": {
+    "agentSkills": [
+      {
+        "path": "./SKILL.md"
+      }
+    ]
+  },
+  "od": {
+    "kind": "scenario",
+    "taskKind": "new-generation",
+    "scenario": "prompt-workflow",
+    "mode": "scenario",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "pipeline": {
+      "stages": [
+        {
+          "id": "discovery",
+          "atoms": [
+            "discovery-question-form"
+          ]
+        },
+        {
+          "id": "plan",
+          "atoms": [
+            "todo-write"
+          ]
+        },
+        {
+          "id": "generate",
+          "atoms": [
+            "file-write",
+            "live-artifact"
+          ]
+        },
+        {
+          "id": "review",
+          "atoms": [
+            "critique-theater"
+          ],
+          "repeat": true,
+          "until": "critique.score>=4 || iterations>=3"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ],
+    "inputs": [
+      {
+        "name": "workflowPrompt",
+        "type": "string",
+        "required": true,
+        "label": "Workflow prompt",
+        "placeholder": "Describe the reusable workflow you want Open Design to run."
+      },
+      {
+        "name": "artifactKind",
+        "type": "string",
+        "required": false,
+        "label": "Artifact kind",
+        "placeholder": "prototype, deck, dashboard, plugin, document, or other"
+      },
+      {
+        "name": "audience",
+        "type": "string",
+        "required": false,
+        "label": "Audience",
+        "placeholder": "product evaluators, customers, internal review, or investors"
+      },
+      {
+        "name": "constraints",
+        "type": "string",
+        "required": false,
+        "label": "Constraints",
+        "placeholder": "References, hard requirements, forbidden actions, delivery format"
+      }
+    ],
+    "useCase": {
+      "query": {
+        "en": "Run this reusable workflow: {{workflowPrompt}}. Target artifact: {{artifactKind}}. Audience: {{audience}}. Constraints: {{constraints}}."
+      },
+      "exampleOutputs": [
+        {
+          "path": "./examples/example-brief.md",
+          "title": "Example workflow brief"
+        }
+      ]
+    }
+  }
+}

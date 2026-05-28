@@ -1,0 +1,124 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "ai-industry-trends-future-potential",
+  "title": "AI Industry Trends Landing Page",
+  "title_i18n": {
+    "en": "AI Industry Trends Landing Page",
+    "zh-CN": "AI 行业趋势与未来潜力落地页"
+  },
+  "version": "0.1.0",
+  "description": "Generate a responsive single-page web prototype about AI industry development trends and future potential.",
+  "description_i18n": {
+    "en": "Generate a responsive single-page web prototype about AI industry development trends and future potential.",
+    "zh-CN": "生成一个围绕 AI 行业发展趋势与未来潜力的响应式单页网页原型。"
+  },
+  "author": {
+    "name": "Local user",
+    "url": "https://github.com/AmyShang-alt"
+  },
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "trends",
+    "landing-page",
+    "web-prototype",
+    "personal"
+  ],
+  "compat": {
+    "agentSkills": [
+      {
+        "path": "./SKILL.md"
+      }
+    ]
+  },
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "mode": "web",
+    "platform": "responsive",
+    "scenario": "insight-landing-page",
+    "context": {
+      "atoms": [
+        "discovery-question-form",
+        "todo-write",
+        "file-write",
+        "live-artifact",
+        "critique-theater"
+      ]
+    },
+    "pipeline": {
+      "stages": [
+        {
+          "id": "discovery",
+          "atoms": [
+            "discovery-question-form"
+          ]
+        },
+        {
+          "id": "plan",
+          "atoms": [
+            "todo-write"
+          ]
+        },
+        {
+          "id": "generate",
+          "atoms": [
+            "file-write",
+            "live-artifact"
+          ]
+        },
+        {
+          "id": "critique",
+          "atoms": [
+            "critique-theater"
+          ],
+          "repeat": true,
+          "until": "critique.score>=4 || iterations>=3"
+        }
+      ]
+    },
+    "useCase": {
+      "query": {
+        "en": "Create a responsive single-page landing page about AI industry development trends and future potential for {{audience}}.",
+        "zh-CN": "为{{audience}}创建一个关于 AI 行业发展趋势与未来潜力的响应式单页落地页。"
+      }
+    },
+    "inputs": [
+      {
+        "name": "audience",
+        "type": "text",
+        "required": false,
+        "default": "individual readers",
+        "label": "Audience",
+        "placeholder": "individual readers, students, founders, investors"
+      },
+      {
+        "name": "topicAngle",
+        "type": "text",
+        "required": false,
+        "label": "Topic angle",
+        "placeholder": "agents, robotics, AI infrastructure, regulation"
+      },
+      {
+        "name": "tone",
+        "type": "select",
+        "required": false,
+        "label": "Tone",
+        "options": [
+          "professional",
+          "editorial",
+          "optimistic",
+          "cautious"
+        ]
+      }
+    ],
+    "capabilities": [
+      "prompt:inject"
+    ]
+  },
+  "plugin": {
+    "repo": "https://github.com/AmyShang-alt/ai-industry-trends-future-potential"
+  },
+  "homepage": "https://github.com/AmyShang-alt/ai-industry-trends-future-potential"
+}

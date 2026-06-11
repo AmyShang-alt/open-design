@@ -1,0 +1,19 @@
+{
+  "candidateId": "c9cfced3-64d1-4ff4-b0f9-4a23cd2fadfc",
+  "projectId": "a6cd6949-67b3-4368-9845-eb21d37cfdee",
+  "runId": "5b00f09c-8aec-44fb-b0c5-089038b89d08",
+  "conversationId": "87112779-192f-4f28-9e14-0d2ac46d025a",
+  "provenance": {
+    "summary": "Detected from mq8wwr9f-feishu_skill.md after a successful run.",
+    "detectedAt": 1781146976721
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mq8wwr9f-feishu_skill.md",
+      "label": "mq8wwr9f-feishu_skill.md",
+      "size": 36855,
+      "copied": true
+    }
+  ]
+}

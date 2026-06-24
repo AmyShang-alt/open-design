@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "refly-design-system-mqrj9q5m",
+  "title": "Refly Design System",
+  "version": "0.1.0",
+  "description": "Refly.ai is the world's first \"Vibe Workflow\" platform — empowering non-technical creators to automate tasks, generate production-ready content, and monetize their creations through natural language and a visual canvas. ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

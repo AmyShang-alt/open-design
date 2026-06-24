@@ -1,0 +1,47 @@
+{
+  "candidateId": "540aadcc-04a7-4533-ace5-46fa1c5b009e",
+  "projectId": "brand-refly-dc87b5",
+  "runId": "7462a78b-3557-4016-a0f3-43fdd08b6ede",
+  "conversationId": "2e41abe1-b870-42ff-b903-db7d90d9ff2f",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782272408642
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 13204,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6987,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2745,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3336,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8621,
+      "copied": true
+    }
+  ]
+}
